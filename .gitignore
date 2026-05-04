@@ -1,0 +1,27 @@
+# Environnement virtuel
+.venv/
+
+# Modèles lourds
+models/
+
+# Outputs générés
+output/
+
+# Musiques (droits d'auteur)
+music/
+
+# Credentials & cookies — NE JAMAIS COMMITER
+cookies.txt
+config.local.py
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers temporaires
+*.tmp
+temp_*.mp4
+
+# Configuration locale Claude Code
+.claude/
